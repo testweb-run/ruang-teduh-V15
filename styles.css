@@ -435,7 +435,8 @@ section {
 
 .illustration-holder svg {
   width: 80%;
-  height: 80%;
+  height: auto;
+  aspect-ratio: 1;
 }
 
 .floating-doodle {
@@ -511,6 +512,7 @@ section {
 
 .about-illustration svg {
   width: 100%;
+  height: auto;
   max-height: 350px;
 }
 
@@ -1660,13 +1662,24 @@ footer {
   }
   
   .emoji-scale {
-    gap: 10px;
+    gap: 8px;
   }
   
   .emoji-btn {
-    width: 60px;
-    height: 60px;
-    font-size: 30px;
+    width: 52px;
+    height: 52px;
+    font-size: 24px;
+    border-radius: 12px;
+    box-shadow: 2px 2px 0 var(--border-color);
+  }
+  
+  .emoji-label {
+    font-size: 8px;
+    margin-top: 2px;
+  }
+
+  .testimonial-track {
+    height: 280px;
   }
   
   .chat-message {
